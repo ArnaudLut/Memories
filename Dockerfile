@@ -7,7 +7,7 @@
 # forme que Dependabot sait suivre. NODE_IMAGE permet de tirer la même image
 # depuis un miroir ; par défaut, il désigne l'étape qui porte l'image officielle.
 ARG NODE_IMAGE=node-officielle
-FROM node:24.22.2-trixie-slim@sha256:0820eaa85e07d0490446dd01d14707e17e6108a36988cf374899cd057eb3812d AS node-officielle
+FROM node:26.14.0-trixie-slim@sha256:0266f6c9d930c7e62881a56f737231ea23fc02b0e96703da0784a09032f71389 AS node-officielle
 
 FROM ${NODE_IMAGE} AS base
 WORKDIR /app
